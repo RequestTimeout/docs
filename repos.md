@@ -3,17 +3,17 @@
 
 # modID
 ```diff
-diff --git a/LICENSE.md b/LICENSE.md
-index d2fe92c..857a8ac 100644
---- a/LICENSE.md
-+++ b/LICENSE.md
-@@ -1,6 +1,6 @@
- # All Rights Reserved
- 
--Copyright (c) 2026 [Request Timeout](https://github.com/RequestTimeout)
-+Copyright (c) YEAR [Request Timeout](https://github.com/RequestTimeout)
- 
- All rights reserved.
+diff --git a/README.md b/README.md
+index 1aed0c5..80c3ab8 100644
+--- a/README.md
++++ b/README.md
+@@ -36,6 +36,3 @@ modID "C:\Users\banana\.minecraft" --json
+ ## License
+ All Rights Reserved.
+ See [`LICENSE`](LICENSE.md) for details.
+-
+-## Authors
+-- [**Request Timeout**](https://github.com/RequestTimeout)
 ```
 # .github
 ```diff
