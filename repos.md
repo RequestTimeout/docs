@@ -17,27 +17,19 @@ index 1aed0c5..80c3ab8 100644
 ```
 # .github
 ```diff
-diff --git a/scripts/diff.py b/scripts/diff.py
-index 0354589..335cb9b 100644
---- a/scripts/diff.py
-+++ b/scripts/diff.py
-@@ -35,6 +35,8 @@
-         name = repo["name"]
-         branch = repo["default_branch"]
+diff --git a/.github/workflows/requesttimeout.pages.dev.yml b/.github/workflows/requesttimeout.pages.dev.yml
+index 8eb6563..4c2530b 100644
+--- a/.github/workflows/requesttimeout.pages.dev.yml
++++ b/.github/workflows/requesttimeout.pages.dev.yml
+@@ -22,7 +22,7 @@ jobs:
+           node-version: 22
  
-+        if name in ["docs"]:
-+            continue
-         print(f"Fetching diff for repo: {name}...")
-         diff_response = requests.get(
-             f"https://api.github.com/repos/RequestTimeout/{name}/commits/{branch}",
-@@ -52,8 +54,6 @@
-         if not diff:
-             continue
- 
--        if name in ["docs"]:
--            continue
-         print(f"Adding repo {name} to output...")
-         output += f"# {name}\n```diff\n{diff}\n```\n"
+       - name: d
+-        working-directory: RequestTimeout/.github
++        working-directory: ./
+         run: npx wrangler pages deploy ./requesttimeout.pages.dev --project-name=requesttimeout
+         env:
+           CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PAT }}
 ```
 # localS
 ```diff
