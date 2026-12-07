@@ -18,18 +18,18 @@ index 1aed0c5..80c3ab8 100644
 # .github
 ```diff
 diff --git a/.github/workflows/requesttimeout.pages.dev.yml b/.github/workflows/requesttimeout.pages.dev.yml
-index 8eb6563..4c2530b 100644
+index 4c2530b..e754e2d 100644
 --- a/.github/workflows/requesttimeout.pages.dev.yml
 +++ b/.github/workflows/requesttimeout.pages.dev.yml
-@@ -22,7 +22,7 @@ jobs:
-           node-version: 22
+@@ -6,7 +6,7 @@ on:
+       - "RequestTimeout/.github/requesttimeout.pages.dev/**"
+   workflow_dispatch:
+   schedule:
+-    - cron: "0 */3 * * *" # Runs each 3 hours
++    - cron: "0 * * * *" # Runs each hour
  
-       - name: d
--        working-directory: RequestTimeout/.github
-+        working-directory: ./
-         run: npx wrangler pages deploy ./requesttimeout.pages.dev --project-name=requesttimeout
-         env:
-           CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PAT }}
+ jobs:
+   j1:
 ```
 # localS
 ```diff
