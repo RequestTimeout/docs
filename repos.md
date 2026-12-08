@@ -1,35 +1,43 @@
 > [!IMPORTANT]
 > Some repositories are excluded from this list
 
-# modID
-```diff
-diff --git a/README.md b/README.md
-index 1aed0c5..80c3ab8 100644
---- a/README.md
-+++ b/README.md
-@@ -36,6 +36,3 @@ modID "C:\Users\banana\.minecraft" --json
- ## License
- All Rights Reserved.
- See [`LICENSE`](LICENSE.md) for details.
--
--## Authors
--- [**Request Timeout**](https://github.com/RequestTimeout)
-```
 # .github
 ```diff
 diff --git a/.github/workflows/requesttimeout.pages.dev.yml b/.github/workflows/requesttimeout.pages.dev.yml
-index 4c2530b..e754e2d 100644
+deleted file mode 100644
+index e754e2d..0000000
 --- a/.github/workflows/requesttimeout.pages.dev.yml
-+++ b/.github/workflows/requesttimeout.pages.dev.yml
-@@ -6,7 +6,7 @@ on:
-       - "RequestTimeout/.github/requesttimeout.pages.dev/**"
-   workflow_dispatch:
-   schedule:
--    - cron: "0 */3 * * *" # Runs each 3 hours
-+    - cron: "0 * * * *" # Runs each hour
- 
- jobs:
-   j1:
++++ /dev/null
+@@ -1,29 +0,0 @@
+-name: requesttimeout.pages.dev
+-
+-on:
+-  push:
+-    paths:
+-      - "RequestTimeout/.github/requesttimeout.pages.dev/**"
+-  workflow_dispatch:
+-  schedule:
+-    - cron: "0 * * * *" # Runs each hour
+-
+-jobs:
+-  j1:
+-    runs-on: ubuntu-latest
+-
+-    steps:
+-      - name: s1
+-        uses: actions/checkout@v4
+-
+-      - name: s2
+-        uses: actions/setup-node@v4
+-        with:
+-          node-version: 22
+-
+-      - name: d
+-        working-directory: ./
+-        run: npx wrangler pages deploy ./requesttimeout.pages.dev --project-name=requesttimeout
+-        env:
+-          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PAT }}
+-          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ID }}
 ```
 # localS
 ```diff
