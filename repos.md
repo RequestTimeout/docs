@@ -3,41 +3,26 @@
 
 # .github
 ```diff
-diff --git a/.github/workflows/requesttimeout.pages.dev.yml b/.github/workflows/requesttimeout.pages.dev.yml
-deleted file mode 100644
-index e754e2d..0000000
---- a/.github/workflows/requesttimeout.pages.dev.yml
-+++ /dev/null
-@@ -1,29 +0,0 @@
--name: requesttimeout.pages.dev
--
--on:
--  push:
--    paths:
--      - "RequestTimeout/.github/requesttimeout.pages.dev/**"
--  workflow_dispatch:
--  schedule:
--    - cron: "0 * * * *" # Runs each hour
--
--jobs:
--  j1:
--    runs-on: ubuntu-latest
--
--    steps:
--      - name: s1
--        uses: actions/checkout@v4
--
--      - name: s2
--        uses: actions/setup-node@v4
--        with:
--          node-version: 22
--
--      - name: d
--        working-directory: ./
--        run: npx wrangler pages deploy ./requesttimeout.pages.dev --project-name=requesttimeout
--        env:
--          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PAT }}
--          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ID }}
+diff --git a/profile/README.md b/profile/README.md
+index 2a1667b..f912774 100644
+--- a/profile/README.md
++++ b/profile/README.md
+@@ -1,5 +1,5 @@
+-# Request Timeout
+-Welcome to Request Timeout.
++# RequestTimeout
++Welcome to RequestTimeout.
+ 
+ We build software, developer tools, experiments, and other projects that seemed like a good idea at the time.
+ 
+@@ -27,7 +27,7 @@ We are interested in learning new technologies and building things that solve pr
+ ---
+ ## Contributing
+ 
+-Request Timeout is an independent organization, and contributions are welcome.
++RequestTimeout is an independent organization, and contributions are welcome.
+ 
+ If you know something we don't, there is a reasonable chance we would like your help.
 ```
 # localS
 ```diff
